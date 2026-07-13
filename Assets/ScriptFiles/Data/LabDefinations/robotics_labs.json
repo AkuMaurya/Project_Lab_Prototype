@@ -1,0 +1,9 @@
+{
+  "labs":
+  [
+    {
+      "id":"robot_arm",
+      "name":"6 Axis Robot Arm Lab"
+    }
+  ]
+}

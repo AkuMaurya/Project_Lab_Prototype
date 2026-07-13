@@ -1,0 +1,11 @@
+{
+  "labId":"robot_arm",
+  "labName":"6 Axis Robot Arm Lab",
+  "sceneName":"RobotArmScene",
+  "phases":
+  [
+    "Orientation",
+    "Practice",
+    "Assessment"
+  ]
+}

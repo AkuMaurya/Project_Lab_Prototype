@@ -1,0 +1,17 @@
+{
+  "subjects":
+  [
+    {
+      "id":"robotics",
+      "name":"Robotics"
+    },
+    {
+      "id":"chemistry",
+      "name":"Chemistry"
+    },
+    {
+      "id":"physics",
+      "name":"Physics"
+    }
+  ]
+}
