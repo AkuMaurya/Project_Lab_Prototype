@@ -16,21 +16,5 @@ Provide a foundation for AI-driven tutoring and Digital Twin integration.
 Support future expansion across multiple domains.
 
 Current Prototype Flow
-Application Start
-    ↓
-Subject Selection
-    ↓
-Lab Selection
-    ↓
-Lab Loading
-    ↓
-Environment Initialization
-    ↓
-Orientation Phase
-    ↓
-Practice Phase
-    ↓
-Assessment Phase
-    ↓
-Feedback
+Application Start --> Subject Selection --> Lab Selection --> Lab Loading --> Environment Initialization --> Orientation Phase --> Practice Phase --> Assessment Phase --> Feedback
 
