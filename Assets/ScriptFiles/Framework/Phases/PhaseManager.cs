@@ -16,7 +16,7 @@ public class PhaseManager : MonoBehaviour
 
     private void Start()
     {
-        StartPhase(LabPhase.Orientation);
+        
     }
 
     public void StartPhase(LabPhase phase)

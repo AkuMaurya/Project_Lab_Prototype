@@ -5,8 +5,11 @@ public class LabManager : MonoBehaviour
     public static LabManager Instance;
 
     [SerializeField]
-    private ILabLoader labLoader;
-
+    private LabLoader labLoader;
+    private void Awake()
+    {
+        Instance = this;
+    }
     public void LoadLab(string labId)
     {
         labLoader.LoadLab(labId);
