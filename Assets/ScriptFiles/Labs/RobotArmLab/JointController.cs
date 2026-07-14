@@ -1,8 +1,11 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class JointController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] private Transform joint;
+    [SerializeField] private Slider slider;
+    [SerializeField] private Vector3 axis;
     void Start()
     {
         
@@ -11,6 +14,6 @@ public class JointController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        joint.localRotation = Quaternion.Euler(axis * slider.value);
     }
 }

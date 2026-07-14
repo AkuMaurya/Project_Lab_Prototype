@@ -1,0 +1,352 @@
+fileFormatVersion: 2
+guid: 1b55afeef57a9a24091df3880fdd3372
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_001
+    second: {fileID: 2100000, guid: d998dce6ff106044e863acde13fc79dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_002
+    second: {fileID: 2100000, guid: 7003c1c6c68283d458c14d02e8be014c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_003
+    second: {fileID: 2100000, guid: 91fadae7e51e7564fabd2c8f6d34f5bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_004
+    second: {fileID: 2100000, guid: cc98375e446a08a42b62ce3b6a7bec1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_Angle
+    second: {fileID: 2100000, guid: c96d1a03e66af55459d5d2602b3ddf95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_001
+    second: {fileID: 2100000, guid: f65719c30d958474a9fa1fe04543000c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_002
+    second: {fileID: 2100000, guid: 724bc0408a29f284883db7f0f32efcd8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_003
+    second: {fileID: 2100000, guid: d72bd1fe337e65b4180c8816d426e5f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_004
+    second: {fileID: 2100000, guid: c01278c9b26e2664d95aa7a7ae4b08fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_Angle
+    second: {fileID: 2100000, guid: 5da7cb80631bc344d909c8048562cd78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Supports
+    second: {fileID: 2100000, guid: 5ed6470bd8f8dd5478029424eacfa596, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wall
+    second: {fileID: 2100000, guid: 465615b819024fc4eaf053cd96c65fa9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wall_Angle
+    second: {fileID: 2100000, guid: afd4088b48f50cc43950a1b17883408f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wall_Angle_Spacer
+    second: {fileID: 2100000, guid: 3c0f93e087410dd4a965a18c79dd0069, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_02_BaseColor
+    second: {fileID: 2800000, guid: b27ad90969b6e6f4b8a1576404e7e7a2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_02_Emissive
+    second: {fileID: 2800000, guid: 648e826372a8f254f87c027743ebddf7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_02_Metallic
+    second: {fileID: 2800000, guid: b95b41c21b06f4842b91ce335160fa30, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_02_Normal
+    second: {fileID: 2800000, guid: 85acb73ae9094a841b612852b98586e9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_BaseColor
+    second: {fileID: 2800000, guid: d939b1e5984271446b021e3f3d436537, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_Emissive
+    second: {fileID: 2800000, guid: 4e5c3401bcc526d47b7431c0a5842875, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_Metallic
+    second: {fileID: 2800000, guid: 2f136cfe739b2384f9320480ade3e62d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonCeiling_Normal
+    second: {fileID: 2800000, guid: 03e8dc2ce83214a4ba26e838721a2dcc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_02_BaseColour
+    second: {fileID: 2800000, guid: 76a9900197cff584bb64e17f1b99cb17, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_02_Emissive
+    second: {fileID: 2800000, guid: 2d2dfee0ccfc3aa4a80f2aab8b3f8703, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_02_Metallic
+    second: {fileID: 2800000, guid: e81a2209dcd8ce74cbee71df87a2912b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_02_Normal
+    second: {fileID: 2800000, guid: 80f7f40cda3502a45bcd52d912cc0639, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_03_BaseColor
+    second: {fileID: 2800000, guid: b8d4a83ce973cb7468a63aa92c386bdd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_03_Emissive
+    second: {fileID: 2800000, guid: 59f8c9dd718257447ad412a5f3fcf1ea, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_03_Metallic
+    second: {fileID: 2800000, guid: eda127755df32ff4bad9a4a073e651af, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_03_Normal
+    second: {fileID: 2800000, guid: 37a2cd942734cd24da46278478a5a3ec, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_04_BaseColor
+    second: {fileID: 2800000, guid: 83ce98db90b34bf4dab324a51474dd8d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_04_Metallic
+    second: {fileID: 2800000, guid: fdfae9be70893374e902c45ef13ad1a5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_04_Normal
+    second: {fileID: 2800000, guid: 9596e33e1f0e75f41b77c1f4e531ae6a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_BaseColor
+    second: {fileID: 2800000, guid: ba14f2e2838bd3f4797e2a559d9e7cd8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_Emissive
+    second: {fileID: 2800000, guid: feec3cb7b77167c4495c3cff5b30e493, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_Metallic
+    second: {fileID: 2800000, guid: 34469965952c4864084337306bf2c35c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonFloor_Normal
+    second: {fileID: 2800000, guid: 3b3186029f2b7ae46823b877dc10fc62, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_BaseColor
+    second: {fileID: 2800000, guid: ec62b906e32efb6438ff28e2f86f1d93, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Emissive
+    second: {fileID: 2800000, guid: b24732a890a4b4f41a396927a4b35e53, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Metallic
+    second: {fileID: 2800000, guid: 1eeec57cf6d3fe540aa77120823f4563, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Normal
+    second: {fileID: 2800000, guid: b15a5be630e48714a8030f4a653e02a1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Spacer_BaseColor
+    second: {fileID: 2800000, guid: 701fd80ec13f76748b2c5255f55ce3d4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Spacer_Emissive
+    second: {fileID: 2800000, guid: 35eaad59fd22df4478707e46624b3073, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Spacer_Metallic
+    second: {fileID: 2800000, guid: 0bee4c75686a1a14f8fd0071cda00f42, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Angle_Spacer_Normal
+    second: {fileID: 2800000, guid: edb9679a97e3d0c44a3cb1fbae826338, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_BaseColor
+    second: {fileID: 2800000, guid: 61fdcb65798c2c3469a7b21643035761, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Emissive
+    second: {fileID: 2800000, guid: b1f112f23f986394589d68a404d4f453, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Metallic
+    second: {fileID: 2800000, guid: f8262413c0abf2746ba740256b52667f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_NeonWall_Normal
+    second: {fileID: 2800000, guid: aefbb31fc4662c74d8d6d5e18275ac64, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 30
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 30
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
